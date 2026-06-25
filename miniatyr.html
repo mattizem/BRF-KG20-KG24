@@ -32,12 +32,24 @@
       background: #fff;
       border: 1px solid #ddd;
       border-radius: 4px;
-      text-decoration: none;
-      color: inherit;
       display: flex;
       flex-direction: column;
       overflow: hidden;
       transition: box-shadow 0.15s;
+    }
+    .card-actions {
+      margin-top: 0.35rem;
+      display: flex;
+      gap: 0.6rem;
+    }
+    .card-actions a {
+      color: #0055a5;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 0.7rem;
+    }
+    .card-actions a:hover {
+      text-decoration: underline;
     }
     .card:hover {
       box-shadow: 0 2px 8px rgba(0,0,0,0.18);
@@ -62,486 +74,1326 @@
   <h1>Ritningar 1961</h1>
   <p class="nav"><a href="index.html">← Tillbaka</a></p>
   <div class="grid">
-    <a class="card" href="KG20_KG24_TIFs/03776131.TIF" title="03776131 Ritning - Nybyggnadskarta">
-      <img src="thumbnails/03776131.jpg" alt="03776131 Ritning - Nybyggnadskarta" loading="lazy">
-      <div class="caption">03776131 Ritning - Nybyggnadskarta</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776151.TIF" title="03776151 Ritning - Situationsplan Hus C">
-      <img src="thumbnails/03776151.jpg" alt="03776151 Ritning - Situationsplan Hus C" loading="lazy">
-      <div class="caption">03776151 Ritning - Situationsplan Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776161.TIF" title="03776161 Ritning - Garage plan 1 Hus C">
-      <img src="thumbnails/03776161.jpg" alt="03776161 Ritning - Garage plan 1 Hus C" loading="lazy">
-      <div class="caption">03776161 Ritning - Garage plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776171.TIF" title="03776171 Ritning - Bottenplan plan 2 Hus C">
-      <img src="thumbnails/03776171.jpg" alt="03776171 Ritning - Bottenplan plan 2 Hus C" loading="lazy">
-      <div class="caption">03776171 Ritning - Bottenplan plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776181.TIF" title="03776181 Ritning - Våningsplan plan 3-10 Hus C">
-      <img src="thumbnails/03776181.jpg" alt="03776181 Ritning - Våningsplan plan 3-10 Hus C" loading="lazy">
-      <div class="caption">03776181 Ritning - Våningsplan plan 3-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776191.TIF" title="03776191 Ritning - Takplan plan 11 Hus C">
-      <img src="thumbnails/03776191.jpg" alt="03776191 Ritning - Takplan plan 11 Hus C" loading="lazy">
-      <div class="caption">03776191 Ritning - Takplan plan 11 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776201.TIF" title="03776201 Ritning - Sektion A-A Hus C">
-      <img src="thumbnails/03776201.jpg" alt="03776201 Ritning - Sektion A-A Hus C" loading="lazy">
-      <div class="caption">03776201 Ritning - Sektion A-A Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776211.TIF" title="03776211 Ritning - Sektion B-B,C-C Hus C">
-      <img src="thumbnails/03776211.jpg" alt="03776211 Ritning - Sektion B-B,C-C Hus C" loading="lazy">
-      <div class="caption">03776211 Ritning - Sektion B-B,C-C Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776221.TIF" title="03776221 Ritning - Fasad mot öster Hus C">
-      <img src="thumbnails/03776221.jpg" alt="03776221 Ritning - Fasad mot öster Hus C" loading="lazy">
-      <div class="caption">03776221 Ritning - Fasad mot öster Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776231.TIF" title="03776231 Ritning - Fasad mot väster Hus C">
-      <img src="thumbnails/03776231.jpg" alt="03776231 Ritning - Fasad mot väster Hus C" loading="lazy">
-      <div class="caption">03776231 Ritning - Fasad mot väster Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776241.TIF" title="03776241 Ritning - Gavelfasader Hus C">
-      <img src="thumbnails/03776241.jpg" alt="03776241 Ritning - Gavelfasader Hus C" loading="lazy">
-      <div class="caption">03776241 Ritning - Gavelfasader Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776261.TIF" title="03776261 Ritning - Plan 1 Hus C">
-      <img src="thumbnails/03776261.jpg" alt="03776261 Ritning - Plan 1 Hus C" loading="lazy">
-      <div class="caption">03776261 Ritning - Plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776271.TIF" title="03776271 Ritning - Plan 2 Hus C">
-      <img src="thumbnails/03776271.jpg" alt="03776271 Ritning - Plan 2 Hus C" loading="lazy">
-      <div class="caption">03776271 Ritning - Plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776281.TIF" title="03776281 Ritning - Plan 11 Hus C">
-      <img src="thumbnails/03776281.jpg" alt="03776281 Ritning - Plan 11 Hus C" loading="lazy">
-      <div class="caption">03776281 Ritning - Plan 11 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776291.TIF" title="03776291 Ritning - Sektion A-A Hus C">
-      <img src="thumbnails/03776291.jpg" alt="03776291 Ritning - Sektion A-A Hus C" loading="lazy">
-      <div class="caption">03776291 Ritning - Sektion A-A Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776301.TIF" title="03776301 Ritning - Sektion B-B C-C Hus C">
-      <img src="thumbnails/03776301.jpg" alt="03776301 Ritning - Sektion B-B C-C Hus C" loading="lazy">
-      <div class="caption">03776301 Ritning - Sektion B-B C-C Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776311.TIF" title="03776311 Ritning - Fasad mot öster Hus C">
-      <img src="thumbnails/03776311.jpg" alt="03776311 Ritning - Fasad mot öster Hus C" loading="lazy">
-      <div class="caption">03776311 Ritning - Fasad mot öster Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776321.TIF" title="03776321 Ritning - Fasad mot väster Hus C">
-      <img src="thumbnails/03776321.jpg" alt="03776321 Ritning - Fasad mot väster Hus C" loading="lazy">
-      <div class="caption">03776321 Ritning - Fasad mot väster Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776331.TIF" title="03776331 Ritning - Fasad mot söder och norr Hus C">
-      <img src="thumbnails/03776331.jpg" alt="03776331 Ritning - Fasad mot söder och norr Hus C" loading="lazy">
-      <div class="caption">03776331 Ritning - Fasad mot söder och norr Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776351.TIF" title="03776351 Ritning - Allmänna anvisningar Hus C">
-      <img src="thumbnails/03776351.jpg" alt="03776351 Ritning - Allmänna anvisningar Hus C" loading="lazy">
-      <div class="caption">03776351 Ritning - Allmänna anvisningar Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776361.TIF" title="03776361 Ritning - Stämp för väggbalkar plan 1 Hus C">
-      <img src="thumbnails/03776361.jpg" alt="03776361 Ritning - Stämp för väggbalkar plan 1 Hus C" loading="lazy">
-      <div class="caption">03776361 Ritning - Stämp för väggbalkar plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776371.TIF" title="03776371 Ritning - Stämp för väggbalkar plan 2 Hus C">
-      <img src="thumbnails/03776371.jpg" alt="03776371 Ritning - Stämp för väggbalkar plan 2 Hus C" loading="lazy">
-      <div class="caption">03776371 Ritning - Stämp för väggbalkar plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776381.TIF" title="03776381 Ritning - Formsättning armering för hål- och gjutform Hus C">
-      <img src="thumbnails/03776381.jpg" alt="03776381 Ritning - Formsättning armering för hål- och gjutform Hus C" loading="lazy">
-      <div class="caption">03776381 Ritning - Formsättning armering för hål- och gjutform Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776391.TIF" title="03776391 Ritning - Formsättning armering för hål- och gjutform Hus C">
-      <img src="thumbnails/03776391.jpg" alt="03776391 Ritning - Formsättning armering för hål- och gjutform Hus C" loading="lazy">
-      <div class="caption">03776391 Ritning - Formsättning armering för hål- och gjutform Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776401.TIF" title="03776401 Ritning - Grundplan armering Hus C">
-      <img src="thumbnails/03776401.jpg" alt="03776401 Ritning - Grundplan armering Hus C" loading="lazy">
-      <div class="caption">03776401 Ritning - Grundplan armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776411.TIF" title="03776411 Ritning - Grundplan armering Hus C">
-      <img src="thumbnails/03776411.jpg" alt="03776411 Ritning - Grundplan armering Hus C" loading="lazy">
-      <div class="caption">03776411 Ritning - Grundplan armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776421.TIF" title="03776421 Ritning - Grundplan armering Hus C">
-      <img src="thumbnails/03776421.jpg" alt="03776421 Ritning - Grundplan armering Hus C" loading="lazy">
-      <div class="caption">03776421 Ritning - Grundplan armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776431.TIF" title="03776431 Ritning - Bjälklag över plan 1 armering Hus C">
-      <img src="thumbnails/03776431.jpg" alt="03776431 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
-      <div class="caption">03776431 Ritning - Bjälklag över plan 1 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776441.TIF" title="03776441 Ritning - Bjälklag över plan 1 armering Hus C">
-      <img src="thumbnails/03776441.jpg" alt="03776441 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
-      <div class="caption">03776441 Ritning - Bjälklag över plan 1 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776451.TIF" title="03776451 Ritning - Bjälklag över plan 1 armering Hus C">
-      <img src="thumbnails/03776451.jpg" alt="03776451 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
-      <div class="caption">03776451 Ritning - Bjälklag över plan 1 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776461.TIF" title="03776461 Ritning - Bjälklag över plan 2 armering Hus C">
-      <img src="thumbnails/03776461.jpg" alt="03776461 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
-      <div class="caption">03776461 Ritning - Bjälklag över plan 2 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776471.TIF" title="03776471 Ritning - Bjälklag över plan 2 armering Hus C">
-      <img src="thumbnails/03776471.jpg" alt="03776471 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
-      <div class="caption">03776471 Ritning - Bjälklag över plan 2 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776481.TIF" title="03776481 Ritning - Bjälklag över plan 2 armering Hus C">
-      <img src="thumbnails/03776481.jpg" alt="03776481 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
-      <div class="caption">03776481 Ritning - Bjälklag över plan 2 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776491.TIF" title="03776491 Ritning - Bjälklag över plan 3 armering Hus C">
-      <img src="thumbnails/03776491.jpg" alt="03776491 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
-      <div class="caption">03776491 Ritning - Bjälklag över plan 3 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776501.TIF" title="03776501 Ritning - Bjälklag över plan 3 armering Hus C">
-      <img src="thumbnails/03776501.jpg" alt="03776501 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
-      <div class="caption">03776501 Ritning - Bjälklag över plan 3 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776511.TIF" title="03776511 Ritning - Bjälklag över plan 3 armering Hus C">
-      <img src="thumbnails/03776511.jpg" alt="03776511 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
-      <div class="caption">03776511 Ritning - Bjälklag över plan 3 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776521.TIF" title="03776521 Ritning - Bjälklag över plan 4 armering Hus C">
-      <img src="thumbnails/03776521.jpg" alt="03776521 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
-      <div class="caption">03776521 Ritning - Bjälklag över plan 4 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776531.TIF" title="03776531 Ritning - Bjälklag över plan 4 armering Hus C">
-      <img src="thumbnails/03776531.jpg" alt="03776531 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
-      <div class="caption">03776531 Ritning - Bjälklag över plan 4 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776541.TIF" title="03776541 Ritning - Bjälklag över plan 4 armering Hus C">
-      <img src="thumbnails/03776541.jpg" alt="03776541 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
-      <div class="caption">03776541 Ritning - Bjälklag över plan 4 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776551.TIF" title="03776551 Ritning - Bjälklag över plan 5 armering Hus C">
-      <img src="thumbnails/03776551.jpg" alt="03776551 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
-      <div class="caption">03776551 Ritning - Bjälklag över plan 5 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776561.TIF" title="03776561 Ritning - Bjälklag över plan 5 armering Hus C">
-      <img src="thumbnails/03776561.jpg" alt="03776561 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
-      <div class="caption">03776561 Ritning - Bjälklag över plan 5 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776571.TIF" title="03776571 Ritning - Bjälklag över plan 5 armering Hus C">
-      <img src="thumbnails/03776571.jpg" alt="03776571 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
-      <div class="caption">03776571 Ritning - Bjälklag över plan 5 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776581.TIF" title="03776581 Ritning - Bjälklag över plan 6 armering Hus C">
-      <img src="thumbnails/03776581.jpg" alt="03776581 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
-      <div class="caption">03776581 Ritning - Bjälklag över plan 6 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776591.TIF" title="03776591 Ritning - Bjälklag över plan 6 armering Hus C">
-      <img src="thumbnails/03776591.jpg" alt="03776591 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
-      <div class="caption">03776591 Ritning - Bjälklag över plan 6 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776601.TIF" title="03776601 Ritning - Bjälklag över plan 6 armering Hus C">
-      <img src="thumbnails/03776601.jpg" alt="03776601 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
-      <div class="caption">03776601 Ritning - Bjälklag över plan 6 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776611.TIF" title="03776611 Ritning - Bjälklag över plan 7 armering Hus C">
-      <img src="thumbnails/03776611.jpg" alt="03776611 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
-      <div class="caption">03776611 Ritning - Bjälklag över plan 7 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776621.TIF" title="03776621 Ritning - Bjälklag över plan 7 armering Hus C">
-      <img src="thumbnails/03776621.jpg" alt="03776621 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
-      <div class="caption">03776621 Ritning - Bjälklag över plan 7 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776631.TIF" title="03776631 Ritning - Bjälklag över plan 7 armering Hus C">
-      <img src="thumbnails/03776631.jpg" alt="03776631 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
-      <div class="caption">03776631 Ritning - Bjälklag över plan 7 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776641.TIF" title="03776641 Ritning - Bjälklag över plan 8 armering Hus C">
-      <img src="thumbnails/03776641.jpg" alt="03776641 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
-      <div class="caption">03776641 Ritning - Bjälklag över plan 8 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776651.TIF" title="03776651 Ritning - Bjälklag över plan 8 armering Hus C">
-      <img src="thumbnails/03776651.jpg" alt="03776651 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
-      <div class="caption">03776651 Ritning - Bjälklag över plan 8 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776661.TIF" title="03776661 Ritning - Bjälklag över plan 8 armering Hus C">
-      <img src="thumbnails/03776661.jpg" alt="03776661 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
-      <div class="caption">03776661 Ritning - Bjälklag över plan 8 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776671.TIF" title="03776671 Ritning - Bjälklag över plan 9 armering Hus C">
-      <img src="thumbnails/03776671.jpg" alt="03776671 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
-      <div class="caption">03776671 Ritning - Bjälklag över plan 9 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776681.TIF" title="03776681 Ritning - Bjälklag över plan 9 armering Hus C">
-      <img src="thumbnails/03776681.jpg" alt="03776681 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
-      <div class="caption">03776681 Ritning - Bjälklag över plan 9 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776691.TIF" title="03776691 Ritning - Bjälklag över plan 9 armering Hus C">
-      <img src="thumbnails/03776691.jpg" alt="03776691 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
-      <div class="caption">03776691 Ritning - Bjälklag över plan 9 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776701.TIF" title="03776701 Ritning - Bjälklag över plan 10 armering Hus C">
-      <img src="thumbnails/03776701.jpg" alt="03776701 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
-      <div class="caption">03776701 Ritning - Bjälklag över plan 10 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776711.TIF" title="03776711 Ritning - Bjälklag över plan 10 armering Hus C">
-      <img src="thumbnails/03776711.jpg" alt="03776711 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
-      <div class="caption">03776711 Ritning - Bjälklag över plan 10 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776721.TIF" title="03776721 Ritning - Bjälklag över plan 10 armering Hus C">
-      <img src="thumbnails/03776721.jpg" alt="03776721 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
-      <div class="caption">03776721 Ritning - Bjälklag över plan 10 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776731.TIF" title="03776731 Ritning - Bjälklag över plan 11 armering Hus C">
-      <img src="thumbnails/03776731.jpg" alt="03776731 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
-      <div class="caption">03776731 Ritning - Bjälklag över plan 11 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776741.TIF" title="03776741 Ritning - Bjälklag över plan 11 armering Hus C">
-      <img src="thumbnails/03776741.jpg" alt="03776741 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
-      <div class="caption">03776741 Ritning - Bjälklag över plan 11 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776751.TIF" title="03776751 Ritning - Bjälklag över plan 11 armering Hus C">
-      <img src="thumbnails/03776751.jpg" alt="03776751 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
-      <div class="caption">03776751 Ritning - Bjälklag över plan 11 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776761.TIF" title="03776761 Ritning - Takplan Hus C">
-      <img src="thumbnails/03776761.jpg" alt="03776761 Ritning - Takplan Hus C" loading="lazy">
-      <div class="caption">03776761 Ritning - Takplan Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776771.TIF" title="03776771 Ritning - Takplan Hus C">
-      <img src="thumbnails/03776771.jpg" alt="03776771 Ritning - Takplan Hus C" loading="lazy">
-      <div class="caption">03776771 Ritning - Takplan Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776781.TIF" title="03776781 Ritning - Takplan Hus C">
-      <img src="thumbnails/03776781.jpg" alt="03776781 Ritning - Takplan Hus C" loading="lazy">
-      <div class="caption">03776781 Ritning - Takplan Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776791.TIF" title="03776791 Ritning - Takdetaljer Hus C">
-      <img src="thumbnails/03776791.jpg" alt="03776791 Ritning - Takdetaljer Hus C" loading="lazy">
-      <div class="caption">03776791 Ritning - Takdetaljer Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776801.TIF" title="03776801 Ritning - Takdetaljer Hus C">
-      <img src="thumbnails/03776801.jpg" alt="03776801 Ritning - Takdetaljer Hus C" loading="lazy">
-      <div class="caption">03776801 Ritning - Takdetaljer Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776811.TIF" title="03776811 Ritning - Pelare Hus C">
-      <img src="thumbnails/03776811.jpg" alt="03776811 Ritning - Pelare Hus C" loading="lazy">
-      <div class="caption">03776811 Ritning - Pelare Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776821.TIF" title="03776821 Ritning - Garagetrappa, bjlg över plan 1 Hus C">
-      <img src="thumbnails/03776821.jpg" alt="03776821 Ritning - Garagetrappa, bjlg över plan 1 Hus C" loading="lazy">
-      <div class="caption">03776821 Ritning - Garagetrappa, bjlg över plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776831.TIF" title="03776831 Ritning - Detaljer plan 2 Hus C">
-      <img src="thumbnails/03776831.jpg" alt="03776831 Ritning - Detaljer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776831 Ritning - Detaljer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776841.TIF" title="03776841 Ritning - Detaljer plan 2 Hus C">
-      <img src="thumbnails/03776841.jpg" alt="03776841 Ritning - Detaljer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776841 Ritning - Detaljer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776851.TIF" title="03776851 Ritning - Uth.lokal plan 2, detaljer Hus C">
-      <img src="thumbnails/03776851.jpg" alt="03776851 Ritning - Uth.lokal plan 2, detaljer Hus C" loading="lazy">
-      <div class="caption">03776851 Ritning - Uth.lokal plan 2, detaljer Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776861.TIF" title="03776861 Ritning - Våningstrappa plan 2 armering och mått Hus C">
-      <img src="thumbnails/03776861.jpg" alt="03776861 Ritning - Våningstrappa plan 2 armering och mått Hus C" loading="lazy">
-      <div class="caption">03776861 Ritning - Våningstrappa plan 2 armering och mått Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776871.TIF" title="03776871 Ritning - Våningstrappa plan 3-9 armering och mått Hus C">
-      <img src="thumbnails/03776871.jpg" alt="03776871 Ritning - Våningstrappa plan 3-9 armering och mått Hus C" loading="lazy">
-      <div class="caption">03776871 Ritning - Våningstrappa plan 3-9 armering och mått Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776881.TIF" title="03776881 Ritning - Våningstrappa plan 10 armering och mått Hus C">
-      <img src="thumbnails/03776881.jpg" alt="03776881 Ritning - Våningstrappa plan 10 armering och mått Hus C" loading="lazy">
-      <div class="caption">03776881 Ritning - Våningstrappa plan 10 armering och mått Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776891.TIF" title="03776891 Ritning - Balkonger plan 2 armering och mått Hus C">
-      <img src="thumbnails/03776891.jpg" alt="03776891 Ritning - Balkonger plan 2 armering och mått Hus C" loading="lazy">
-      <div class="caption">03776891 Ritning - Balkonger plan 2 armering och mått Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776901.TIF" title="03776901 Ritning - Balkonger plan 4-10 armering och mått Hus C">
-      <img src="thumbnails/03776901.jpg" alt="03776901 Ritning - Balkonger plan 4-10 armering och mått Hus C" loading="lazy">
-      <div class="caption">03776901 Ritning - Balkonger plan 4-10 armering och mått Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776911.TIF" title="03776911 Ritning - Väggelevationer plan 1 Hus C">
-      <img src="thumbnails/03776911.jpg" alt="03776911 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
-      <div class="caption">03776911 Ritning - Väggelevationer plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776921.TIF" title="03776921 Ritning - Väggelevationer plan 1 Hus C">
-      <img src="thumbnails/03776921.jpg" alt="03776921 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
-      <div class="caption">03776921 Ritning - Väggelevationer plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776931.TIF" title="03776931 Ritning - Väggelevationer plan 1 Hus C">
-      <img src="thumbnails/03776931.jpg" alt="03776931 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
-      <div class="caption">03776931 Ritning - Väggelevationer plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776941.TIF" title="03776941 Ritning - Väggelevationer plan 1 Hus C">
-      <img src="thumbnails/03776941.jpg" alt="03776941 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
-      <div class="caption">03776941 Ritning - Väggelevationer plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776951.TIF" title="03776951 Ritning - Väggelevationer plan 1 Hus C">
-      <img src="thumbnails/03776951.jpg" alt="03776951 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
-      <div class="caption">03776951 Ritning - Väggelevationer plan 1 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776961.TIF" title="03776961 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03776961.jpg" alt="03776961 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776961 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776971.TIF" title="03776971 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03776971.jpg" alt="03776971 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776971 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776981.TIF" title="03776981 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03776981.jpg" alt="03776981 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776981 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03776991.TIF" title="03776991 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03776991.jpg" alt="03776991 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03776991 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777001.TIF" title="03777001 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03777001.jpg" alt="03777001 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03777001 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777011.TIF" title="03777011 Ritning - Väggelevationer plan 2 Hus C">
-      <img src="thumbnails/03777011.jpg" alt="03777011 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
-      <div class="caption">03777011 Ritning - Väggelevationer plan 2 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777021.TIF" title="03777021 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777021.jpg" alt="03777021 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777021 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777031.TIF" title="03777031 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777031.jpg" alt="03777031 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777031 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777041.TIF" title="03777041 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777041.jpg" alt="03777041 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777041 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777051.TIF" title="03777051 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777051.jpg" alt="03777051 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777051 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777061.TIF" title="03777061 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777061.jpg" alt="03777061 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777061 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777071.TIF" title="03777071 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777071.jpg" alt="03777071 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777071 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777081.TIF" title="03777081 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777081.jpg" alt="03777081 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777081 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777091.TIF" title="03777091 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777091.jpg" alt="03777091 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777091 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777101.TIF" title="03777101 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777101.jpg" alt="03777101 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777101 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777111.TIF" title="03777111 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777111.jpg" alt="03777111 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777111 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777121.TIF" title="03777121 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777121.jpg" alt="03777121 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777121 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777131.TIF" title="03777131 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777131.jpg" alt="03777131 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777131 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777141.TIF" title="03777141 Ritning - Väggelevationer plan 3,4,5 Hus C">
-      <img src="thumbnails/03777141.jpg" alt="03777141 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
-      <div class="caption">03777141 Ritning - Väggelevationer plan 3,4,5 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777151.TIF" title="03777151 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777151.jpg" alt="03777151 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777151 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777161.TIF" title="03777161 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777161.jpg" alt="03777161 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777161 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777171.TIF" title="03777171 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777171.jpg" alt="03777171 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777171 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777181.TIF" title="03777181 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777181.jpg" alt="03777181 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777181 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777191.TIF" title="03777191 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777191.jpg" alt="03777191 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777191 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777201.TIF" title="03777201 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777201.jpg" alt="03777201 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777201 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777211.TIF" title="03777211 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777211.jpg" alt="03777211 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777211 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777221.TIF" title="03777221 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777221.jpg" alt="03777221 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777221 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777231.TIF" title="03777231 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777231.jpg" alt="03777231 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777231 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777241.TIF" title="03777241 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777241.jpg" alt="03777241 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777241 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777251.TIF" title="03777251 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777251.jpg" alt="03777251 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777251 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777261.TIF" title="03777261 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777261.jpg" alt="03777261 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777261 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777271.TIF" title="03777271 Ritning - Väggelevationer plan 6-10 Hus C">
-      <img src="thumbnails/03777271.jpg" alt="03777271 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
-      <div class="caption">03777271 Ritning - Väggelevationer plan 6-10 Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777281.TIF" title="03777281 Ritning - Väggelevationer plan 11 armering Hus C">
-      <img src="thumbnails/03777281.jpg" alt="03777281 Ritning - Väggelevationer plan 11 armering Hus C" loading="lazy">
-      <div class="caption">03777281 Ritning - Väggelevationer plan 11 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777291.TIF" title="03777291 Ritning - Väggelevationer plan 11 armering Hus C">
-      <img src="thumbnails/03777291.jpg" alt="03777291 Ritning - Väggelevationer plan 11 armering Hus C" loading="lazy">
-      <div class="caption">03777291 Ritning - Väggelevationer plan 11 armering Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777311.TIF" title="03777311 Ritning - Hiss norra delen Hus C">
-      <img src="thumbnails/03777311.jpg" alt="03777311 Ritning - Hiss norra delen Hus C" loading="lazy">
-      <div class="caption">03777311 Ritning - Hiss norra delen Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777331.TIF" title="03777331 Ritning - Hiss södra delen Hus C">
-      <img src="thumbnails/03777331.jpg" alt="03777331 Ritning - Hiss södra delen Hus C" loading="lazy">
-      <div class="caption">03777331 Ritning - Hiss södra delen Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777411.TIF" title="03777411 Ritning - Trädgården arbetsritning Hus C">
-      <img src="thumbnails/03777411.jpg" alt="03777411 Ritning - Trädgården arbetsritning Hus C" loading="lazy">
-      <div class="caption">03777411 Ritning - Trädgården arbetsritning Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777421.TIF" title="03777421 Ritning - Trädgården planeringsplan Hus C">
-      <img src="thumbnails/03777421.jpg" alt="03777421 Ritning - Trädgården planeringsplan Hus C" loading="lazy">
-      <div class="caption">03777421 Ritning - Trädgården planeringsplan Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777431.TIF" title="03777431 Ritning - Trädgården planeringsritning Hus C">
-      <img src="thumbnails/03777431.jpg" alt="03777431 Ritning - Trädgården planeringsritning Hus C" loading="lazy">
-      <div class="caption">03777431 Ritning - Trädgården planeringsritning Hus C</div>
-    </a>
-    <a class="card" href="KG20_KG24_TIFs/03777451.TIF" title="03777451 Ritning - Trädgården planeringsritning Hus C">
-      <img src="thumbnails/03777451.jpg" alt="03777451 Ritning - Trädgården planeringsritning Hus C" loading="lazy">
-      <div class="caption">03777451 Ritning - Trädgården planeringsritning Hus C</div>
-    </a>
+    <div class="card">
+      <a href="thumbnails/03776131.jpg" target="_blank">
+        <img src="thumbnails/03776131.jpg" alt="03776131 Ritning - Nybyggnadskarta" loading="lazy">
+      </a>
+      <div class="caption">03776131 Ritning - Nybyggnadskarta
+        <div class="card-actions">
+          <a href="thumbnails/03776131.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776131.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776151.jpg" target="_blank">
+        <img src="thumbnails/03776151.jpg" alt="03776151 Ritning - Situationsplan Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776151 Ritning - Situationsplan Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776151.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776151.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776161.jpg" target="_blank">
+        <img src="thumbnails/03776161.jpg" alt="03776161 Ritning - Garage plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776161 Ritning - Garage plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776161.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776161.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776171.jpg" target="_blank">
+        <img src="thumbnails/03776171.jpg" alt="03776171 Ritning - Bottenplan plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776171 Ritning - Bottenplan plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776171.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776171.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776181.jpg" target="_blank">
+        <img src="thumbnails/03776181.jpg" alt="03776181 Ritning - Våningsplan plan 3-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776181 Ritning - Våningsplan plan 3-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776181.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776181.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776191.jpg" target="_blank">
+        <img src="thumbnails/03776191.jpg" alt="03776191 Ritning - Takplan plan 11 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776191 Ritning - Takplan plan 11 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776191.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776191.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776201.jpg" target="_blank">
+        <img src="thumbnails/03776201.jpg" alt="03776201 Ritning - Sektion A-A Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776201 Ritning - Sektion A-A Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776201.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776201.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776211.jpg" target="_blank">
+        <img src="thumbnails/03776211.jpg" alt="03776211 Ritning - Sektion B-B,C-C Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776211 Ritning - Sektion B-B,C-C Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776211.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776211.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776221.jpg" target="_blank">
+        <img src="thumbnails/03776221.jpg" alt="03776221 Ritning - Fasad mot öster Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776221 Ritning - Fasad mot öster Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776221.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776221.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776231.jpg" target="_blank">
+        <img src="thumbnails/03776231.jpg" alt="03776231 Ritning - Fasad mot väster Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776231 Ritning - Fasad mot väster Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776231.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776231.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776241.jpg" target="_blank">
+        <img src="thumbnails/03776241.jpg" alt="03776241 Ritning - Gavelfasader Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776241 Ritning - Gavelfasader Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776241.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776241.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776261.jpg" target="_blank">
+        <img src="thumbnails/03776261.jpg" alt="03776261 Ritning - Plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776261 Ritning - Plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776261.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776261.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776271.jpg" target="_blank">
+        <img src="thumbnails/03776271.jpg" alt="03776271 Ritning - Plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776271 Ritning - Plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776271.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776271.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776281.jpg" target="_blank">
+        <img src="thumbnails/03776281.jpg" alt="03776281 Ritning - Plan 11 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776281 Ritning - Plan 11 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776281.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776281.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776291.jpg" target="_blank">
+        <img src="thumbnails/03776291.jpg" alt="03776291 Ritning - Sektion A-A Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776291 Ritning - Sektion A-A Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776291.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776291.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776301.jpg" target="_blank">
+        <img src="thumbnails/03776301.jpg" alt="03776301 Ritning - Sektion B-B C-C Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776301 Ritning - Sektion B-B C-C Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776301.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776301.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776311.jpg" target="_blank">
+        <img src="thumbnails/03776311.jpg" alt="03776311 Ritning - Fasad mot öster Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776311 Ritning - Fasad mot öster Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776311.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776311.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776321.jpg" target="_blank">
+        <img src="thumbnails/03776321.jpg" alt="03776321 Ritning - Fasad mot väster Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776321 Ritning - Fasad mot väster Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776321.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776321.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776331.jpg" target="_blank">
+        <img src="thumbnails/03776331.jpg" alt="03776331 Ritning - Fasad mot söder och norr Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776331 Ritning - Fasad mot söder och norr Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776331.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776331.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776351.jpg" target="_blank">
+        <img src="thumbnails/03776351.jpg" alt="03776351 Ritning - Allmänna anvisningar Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776351 Ritning - Allmänna anvisningar Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776351.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776351.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776361.jpg" target="_blank">
+        <img src="thumbnails/03776361.jpg" alt="03776361 Ritning - Stämp för väggbalkar plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776361 Ritning - Stämp för väggbalkar plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776361.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776361.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776371.jpg" target="_blank">
+        <img src="thumbnails/03776371.jpg" alt="03776371 Ritning - Stämp för väggbalkar plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776371 Ritning - Stämp för väggbalkar plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776371.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776371.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776381.jpg" target="_blank">
+        <img src="thumbnails/03776381.jpg" alt="03776381 Ritning - Formsättning armering för hål- och gjutform Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776381 Ritning - Formsättning armering för hål- och gjutform Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776381.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776381.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776391.jpg" target="_blank">
+        <img src="thumbnails/03776391.jpg" alt="03776391 Ritning - Formsättning armering för hål- och gjutform Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776391 Ritning - Formsättning armering för hål- och gjutform Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776391.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776391.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776401.jpg" target="_blank">
+        <img src="thumbnails/03776401.jpg" alt="03776401 Ritning - Grundplan armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776401 Ritning - Grundplan armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776401.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776401.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776411.jpg" target="_blank">
+        <img src="thumbnails/03776411.jpg" alt="03776411 Ritning - Grundplan armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776411 Ritning - Grundplan armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776411.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776411.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776421.jpg" target="_blank">
+        <img src="thumbnails/03776421.jpg" alt="03776421 Ritning - Grundplan armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776421 Ritning - Grundplan armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776421.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776421.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776431.jpg" target="_blank">
+        <img src="thumbnails/03776431.jpg" alt="03776431 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776431 Ritning - Bjälklag över plan 1 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776431.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776431.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776441.jpg" target="_blank">
+        <img src="thumbnails/03776441.jpg" alt="03776441 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776441 Ritning - Bjälklag över plan 1 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776441.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776441.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776451.jpg" target="_blank">
+        <img src="thumbnails/03776451.jpg" alt="03776451 Ritning - Bjälklag över plan 1 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776451 Ritning - Bjälklag över plan 1 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776451.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776451.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776461.jpg" target="_blank">
+        <img src="thumbnails/03776461.jpg" alt="03776461 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776461 Ritning - Bjälklag över plan 2 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776461.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776461.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776471.jpg" target="_blank">
+        <img src="thumbnails/03776471.jpg" alt="03776471 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776471 Ritning - Bjälklag över plan 2 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776471.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776471.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776481.jpg" target="_blank">
+        <img src="thumbnails/03776481.jpg" alt="03776481 Ritning - Bjälklag över plan 2 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776481 Ritning - Bjälklag över plan 2 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776481.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776481.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776491.jpg" target="_blank">
+        <img src="thumbnails/03776491.jpg" alt="03776491 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776491 Ritning - Bjälklag över plan 3 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776491.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776491.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776501.jpg" target="_blank">
+        <img src="thumbnails/03776501.jpg" alt="03776501 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776501 Ritning - Bjälklag över plan 3 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776501.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776501.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776511.jpg" target="_blank">
+        <img src="thumbnails/03776511.jpg" alt="03776511 Ritning - Bjälklag över plan 3 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776511 Ritning - Bjälklag över plan 3 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776511.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776511.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776521.jpg" target="_blank">
+        <img src="thumbnails/03776521.jpg" alt="03776521 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776521 Ritning - Bjälklag över plan 4 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776521.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776521.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776531.jpg" target="_blank">
+        <img src="thumbnails/03776531.jpg" alt="03776531 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776531 Ritning - Bjälklag över plan 4 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776531.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776531.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776541.jpg" target="_blank">
+        <img src="thumbnails/03776541.jpg" alt="03776541 Ritning - Bjälklag över plan 4 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776541 Ritning - Bjälklag över plan 4 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776541.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776541.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776551.jpg" target="_blank">
+        <img src="thumbnails/03776551.jpg" alt="03776551 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776551 Ritning - Bjälklag över plan 5 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776551.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776551.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776561.jpg" target="_blank">
+        <img src="thumbnails/03776561.jpg" alt="03776561 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776561 Ritning - Bjälklag över plan 5 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776561.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776561.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776571.jpg" target="_blank">
+        <img src="thumbnails/03776571.jpg" alt="03776571 Ritning - Bjälklag över plan 5 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776571 Ritning - Bjälklag över plan 5 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776571.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776571.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776581.jpg" target="_blank">
+        <img src="thumbnails/03776581.jpg" alt="03776581 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776581 Ritning - Bjälklag över plan 6 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776581.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776581.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776591.jpg" target="_blank">
+        <img src="thumbnails/03776591.jpg" alt="03776591 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776591 Ritning - Bjälklag över plan 6 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776591.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776591.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776601.jpg" target="_blank">
+        <img src="thumbnails/03776601.jpg" alt="03776601 Ritning - Bjälklag över plan 6 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776601 Ritning - Bjälklag över plan 6 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776601.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776601.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776611.jpg" target="_blank">
+        <img src="thumbnails/03776611.jpg" alt="03776611 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776611 Ritning - Bjälklag över plan 7 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776611.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776611.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776621.jpg" target="_blank">
+        <img src="thumbnails/03776621.jpg" alt="03776621 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776621 Ritning - Bjälklag över plan 7 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776621.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776621.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776631.jpg" target="_blank">
+        <img src="thumbnails/03776631.jpg" alt="03776631 Ritning - Bjälklag över plan 7 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776631 Ritning - Bjälklag över plan 7 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776631.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776631.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776641.jpg" target="_blank">
+        <img src="thumbnails/03776641.jpg" alt="03776641 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776641 Ritning - Bjälklag över plan 8 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776641.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776641.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776651.jpg" target="_blank">
+        <img src="thumbnails/03776651.jpg" alt="03776651 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776651 Ritning - Bjälklag över plan 8 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776651.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776651.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776661.jpg" target="_blank">
+        <img src="thumbnails/03776661.jpg" alt="03776661 Ritning - Bjälklag över plan 8 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776661 Ritning - Bjälklag över plan 8 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776661.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776661.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776671.jpg" target="_blank">
+        <img src="thumbnails/03776671.jpg" alt="03776671 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776671 Ritning - Bjälklag över plan 9 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776671.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776671.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776681.jpg" target="_blank">
+        <img src="thumbnails/03776681.jpg" alt="03776681 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776681 Ritning - Bjälklag över plan 9 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776681.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776681.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776691.jpg" target="_blank">
+        <img src="thumbnails/03776691.jpg" alt="03776691 Ritning - Bjälklag över plan 9 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776691 Ritning - Bjälklag över plan 9 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776691.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776691.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776701.jpg" target="_blank">
+        <img src="thumbnails/03776701.jpg" alt="03776701 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776701 Ritning - Bjälklag över plan 10 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776701.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776701.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776711.jpg" target="_blank">
+        <img src="thumbnails/03776711.jpg" alt="03776711 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776711 Ritning - Bjälklag över plan 10 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776711.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776711.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776721.jpg" target="_blank">
+        <img src="thumbnails/03776721.jpg" alt="03776721 Ritning - Bjälklag över plan 10 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776721 Ritning - Bjälklag över plan 10 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776721.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776721.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776731.jpg" target="_blank">
+        <img src="thumbnails/03776731.jpg" alt="03776731 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776731 Ritning - Bjälklag över plan 11 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776731.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776731.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776741.jpg" target="_blank">
+        <img src="thumbnails/03776741.jpg" alt="03776741 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776741 Ritning - Bjälklag över plan 11 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776741.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776741.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776751.jpg" target="_blank">
+        <img src="thumbnails/03776751.jpg" alt="03776751 Ritning - Bjälklag över plan 11 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776751 Ritning - Bjälklag över plan 11 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776751.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776751.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776761.jpg" target="_blank">
+        <img src="thumbnails/03776761.jpg" alt="03776761 Ritning - Takplan Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776761 Ritning - Takplan Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776761.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776761.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776771.jpg" target="_blank">
+        <img src="thumbnails/03776771.jpg" alt="03776771 Ritning - Takplan Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776771 Ritning - Takplan Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776771.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776771.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776781.jpg" target="_blank">
+        <img src="thumbnails/03776781.jpg" alt="03776781 Ritning - Takplan Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776781 Ritning - Takplan Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776781.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776781.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776791.jpg" target="_blank">
+        <img src="thumbnails/03776791.jpg" alt="03776791 Ritning - Takdetaljer Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776791 Ritning - Takdetaljer Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776791.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776791.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776801.jpg" target="_blank">
+        <img src="thumbnails/03776801.jpg" alt="03776801 Ritning - Takdetaljer Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776801 Ritning - Takdetaljer Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776801.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776801.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776811.jpg" target="_blank">
+        <img src="thumbnails/03776811.jpg" alt="03776811 Ritning - Pelare Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776811 Ritning - Pelare Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776811.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776811.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776821.jpg" target="_blank">
+        <img src="thumbnails/03776821.jpg" alt="03776821 Ritning - Garagetrappa, bjlg över plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776821 Ritning - Garagetrappa, bjlg över plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776821.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776821.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776831.jpg" target="_blank">
+        <img src="thumbnails/03776831.jpg" alt="03776831 Ritning - Detaljer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776831 Ritning - Detaljer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776831.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776831.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776841.jpg" target="_blank">
+        <img src="thumbnails/03776841.jpg" alt="03776841 Ritning - Detaljer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776841 Ritning - Detaljer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776841.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776841.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776851.jpg" target="_blank">
+        <img src="thumbnails/03776851.jpg" alt="03776851 Ritning - Uth.lokal plan 2, detaljer Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776851 Ritning - Uth.lokal plan 2, detaljer Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776851.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776851.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776861.jpg" target="_blank">
+        <img src="thumbnails/03776861.jpg" alt="03776861 Ritning - Våningstrappa plan 2 armering och mått Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776861 Ritning - Våningstrappa plan 2 armering och mått Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776861.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776861.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776871.jpg" target="_blank">
+        <img src="thumbnails/03776871.jpg" alt="03776871 Ritning - Våningstrappa plan 3-9 armering och mått Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776871 Ritning - Våningstrappa plan 3-9 armering och mått Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776871.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776871.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776881.jpg" target="_blank">
+        <img src="thumbnails/03776881.jpg" alt="03776881 Ritning - Våningstrappa plan 10 armering och mått Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776881 Ritning - Våningstrappa plan 10 armering och mått Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776881.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776881.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776891.jpg" target="_blank">
+        <img src="thumbnails/03776891.jpg" alt="03776891 Ritning - Balkonger plan 2 armering och mått Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776891 Ritning - Balkonger plan 2 armering och mått Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776891.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776891.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776901.jpg" target="_blank">
+        <img src="thumbnails/03776901.jpg" alt="03776901 Ritning - Balkonger plan 4-10 armering och mått Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776901 Ritning - Balkonger plan 4-10 armering och mått Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776901.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776901.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776911.jpg" target="_blank">
+        <img src="thumbnails/03776911.jpg" alt="03776911 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776911 Ritning - Väggelevationer plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776911.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776911.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776921.jpg" target="_blank">
+        <img src="thumbnails/03776921.jpg" alt="03776921 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776921 Ritning - Väggelevationer plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776921.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776921.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776931.jpg" target="_blank">
+        <img src="thumbnails/03776931.jpg" alt="03776931 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776931 Ritning - Väggelevationer plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776931.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776931.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776941.jpg" target="_blank">
+        <img src="thumbnails/03776941.jpg" alt="03776941 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776941 Ritning - Väggelevationer plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776941.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776941.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776951.jpg" target="_blank">
+        <img src="thumbnails/03776951.jpg" alt="03776951 Ritning - Väggelevationer plan 1 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776951 Ritning - Väggelevationer plan 1 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776951.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776951.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776961.jpg" target="_blank">
+        <img src="thumbnails/03776961.jpg" alt="03776961 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776961 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776961.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776961.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776971.jpg" target="_blank">
+        <img src="thumbnails/03776971.jpg" alt="03776971 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776971 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776971.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776971.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776981.jpg" target="_blank">
+        <img src="thumbnails/03776981.jpg" alt="03776981 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776981 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776981.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776981.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03776991.jpg" target="_blank">
+        <img src="thumbnails/03776991.jpg" alt="03776991 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03776991 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03776991.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03776991.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777001.jpg" target="_blank">
+        <img src="thumbnails/03777001.jpg" alt="03777001 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777001 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777001.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777001.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777011.jpg" target="_blank">
+        <img src="thumbnails/03777011.jpg" alt="03777011 Ritning - Väggelevationer plan 2 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777011 Ritning - Väggelevationer plan 2 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777011.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777011.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777021.jpg" target="_blank">
+        <img src="thumbnails/03777021.jpg" alt="03777021 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777021 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777021.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777021.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777031.jpg" target="_blank">
+        <img src="thumbnails/03777031.jpg" alt="03777031 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777031 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777031.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777031.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777041.jpg" target="_blank">
+        <img src="thumbnails/03777041.jpg" alt="03777041 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777041 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777041.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777041.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777051.jpg" target="_blank">
+        <img src="thumbnails/03777051.jpg" alt="03777051 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777051 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777051.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777051.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777061.jpg" target="_blank">
+        <img src="thumbnails/03777061.jpg" alt="03777061 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777061 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777061.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777061.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777071.jpg" target="_blank">
+        <img src="thumbnails/03777071.jpg" alt="03777071 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777071 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777071.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777071.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777081.jpg" target="_blank">
+        <img src="thumbnails/03777081.jpg" alt="03777081 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777081 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777081.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777081.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777091.jpg" target="_blank">
+        <img src="thumbnails/03777091.jpg" alt="03777091 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777091 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777091.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777091.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777101.jpg" target="_blank">
+        <img src="thumbnails/03777101.jpg" alt="03777101 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777101 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777101.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777101.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777111.jpg" target="_blank">
+        <img src="thumbnails/03777111.jpg" alt="03777111 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777111 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777111.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777111.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777121.jpg" target="_blank">
+        <img src="thumbnails/03777121.jpg" alt="03777121 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777121 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777121.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777121.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777131.jpg" target="_blank">
+        <img src="thumbnails/03777131.jpg" alt="03777131 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777131 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777131.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777131.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777141.jpg" target="_blank">
+        <img src="thumbnails/03777141.jpg" alt="03777141 Ritning - Väggelevationer plan 3,4,5 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777141 Ritning - Väggelevationer plan 3,4,5 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777141.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777141.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777151.jpg" target="_blank">
+        <img src="thumbnails/03777151.jpg" alt="03777151 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777151 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777151.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777151.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777161.jpg" target="_blank">
+        <img src="thumbnails/03777161.jpg" alt="03777161 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777161 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777161.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777161.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777171.jpg" target="_blank">
+        <img src="thumbnails/03777171.jpg" alt="03777171 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777171 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777171.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777171.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777181.jpg" target="_blank">
+        <img src="thumbnails/03777181.jpg" alt="03777181 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777181 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777181.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777181.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777191.jpg" target="_blank">
+        <img src="thumbnails/03777191.jpg" alt="03777191 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777191 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777191.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777191.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777201.jpg" target="_blank">
+        <img src="thumbnails/03777201.jpg" alt="03777201 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777201 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777201.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777201.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777211.jpg" target="_blank">
+        <img src="thumbnails/03777211.jpg" alt="03777211 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777211 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777211.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777211.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777221.jpg" target="_blank">
+        <img src="thumbnails/03777221.jpg" alt="03777221 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777221 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777221.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777221.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777231.jpg" target="_blank">
+        <img src="thumbnails/03777231.jpg" alt="03777231 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777231 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777231.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777231.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777241.jpg" target="_blank">
+        <img src="thumbnails/03777241.jpg" alt="03777241 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777241 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777241.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777241.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777251.jpg" target="_blank">
+        <img src="thumbnails/03777251.jpg" alt="03777251 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777251 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777251.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777251.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777261.jpg" target="_blank">
+        <img src="thumbnails/03777261.jpg" alt="03777261 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777261 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777261.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777261.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777271.jpg" target="_blank">
+        <img src="thumbnails/03777271.jpg" alt="03777271 Ritning - Väggelevationer plan 6-10 Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777271 Ritning - Väggelevationer plan 6-10 Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777271.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777271.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777281.jpg" target="_blank">
+        <img src="thumbnails/03777281.jpg" alt="03777281 Ritning - Väggelevationer plan 11 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777281 Ritning - Väggelevationer plan 11 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777281.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777281.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777291.jpg" target="_blank">
+        <img src="thumbnails/03777291.jpg" alt="03777291 Ritning - Väggelevationer plan 11 armering Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777291 Ritning - Väggelevationer plan 11 armering Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777291.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777291.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777311.jpg" target="_blank">
+        <img src="thumbnails/03777311.jpg" alt="03777311 Ritning - Hiss norra delen Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777311 Ritning - Hiss norra delen Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777311.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777311.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777331.jpg" target="_blank">
+        <img src="thumbnails/03777331.jpg" alt="03777331 Ritning - Hiss södra delen Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777331 Ritning - Hiss södra delen Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777331.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777331.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777411.jpg" target="_blank">
+        <img src="thumbnails/03777411.jpg" alt="03777411 Ritning - Trädgården arbetsritning Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777411 Ritning - Trädgården arbetsritning Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777411.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777411.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777421.jpg" target="_blank">
+        <img src="thumbnails/03777421.jpg" alt="03777421 Ritning - Trädgården planeringsplan Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777421 Ritning - Trädgården planeringsplan Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777421.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777421.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777431.jpg" target="_blank">
+        <img src="thumbnails/03777431.jpg" alt="03777431 Ritning - Trädgården planeringsritning Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777431 Ritning - Trädgården planeringsritning Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777431.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777431.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="thumbnails/03777451.jpg" target="_blank">
+        <img src="thumbnails/03777451.jpg" alt="03777451 Ritning - Trädgården planeringsritning Hus C" loading="lazy">
+      </a>
+      <div class="caption">03777451 Ritning - Trädgården planeringsritning Hus C
+        <div class="card-actions">
+          <a href="thumbnails/03777451.jpg" target="_blank">VIEW</a>
+          <a href="KG20_KG24_TIFs/03777451.TIF" download>DOWNLOAD</a>
+        </div>
+      </div>
+    </div>
   </div>
 </body>
 </html>
